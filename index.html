@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>De Haai — Kleding</title>
+  <style>
+    :root{--bg:#fbfbfd;--primary:#d00000;--accent:#ff6b6b;--muted:#6b7280}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;background:var(--bg);color:#0f172a}
+    .site{max-width:1100px;margin:36px auto;padding:20px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--primary),#7f0000);display:flex;align-items:center;justify-content:center;color:white;font-weight:800;font-size:22px}
+    h1{margin:0;font-size:20px}
+    nav a{margin-left:12px;color:var(--muted);text-decoration:none;font-weight:600}
+
+    .hero{display:flex;gap:24px;align-items:center;margin-top:24px;padding:22px;border-radius:14px;background:linear-gradient(180deg,#fff,#f3f4f6);box-shadow:0 8px 30px rgba(2,6,23,0.06)}
+    .hero-left{flex:1}
+    .hero-right{width:320px}
+    .cta{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--primary);color:white;font-weight:700;text-decoration:none}
+
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:20px}
+    .card{background:white;border-radius:12px;padding:12px;box-shadow:0 6px 18px rgba(11,27,55,0.06);border:1px solid rgba(15,23,42,0.04)}
+    .img{height:180px;border-radius:8px;background:linear-gradient(135deg,#ffecec,#fff0f6);display:flex;align-items:center;justify-content:center;color:var(--muted);font-weight:700}
+    .product-title{margin:8px 0 0;font-weight:700}
+    .price{color:var(--primary);font-weight:800}
+
+    footer{margin-top:28px;padding:18px;text-align:center;color:var(--muted);font-size:13px}
+
+    @media (max-width:720px){.hero{flex-direction:column}.hero-right{width:100%}}
+  </style>
+</head>
+<body>
+  <div class="site">
+    <header>
+      <div class="brand">
+        <div class="logo" style="padding:0;overflow:hidden;border-radius:0;background:none;"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAVgAAAFgCAYAAAD+RWGAAAAMZ2lDQ1BJQ0MgUHJvZmlsZQAASImVVwdUU8kanltSSWiBUKSE3gSR..." alt="De Haai logo" style="width:56px;height:56px;object-fit:contain;" /></div>
+        <div>
+          <h1>De Haai</h1>
+          <div style="color:var(--muted);font-size:13px">Moderne kleding — duurzaam & betaalbaar</div>
+        </div>
+      </div>
+      <nav aria-label="Hoofdmenu">
+        <a href="#collectie">Collectie</a>
+        <a href="#over">Over</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero" role="region" aria-labelledby="hero-title">
+      <div class="hero-left">
+        <h2 id="hero-title">Zomerse essentials — Nieuwe collectie</h2>
+        <p style="color:var(--muted);margin-top:8px">Minimalistische designs, comfort en aandacht voor materialen. Bekijk de bestsellers of shop de volledige collectie.</p>
+        <div style="margin-top:14px">
+          <a class="cta" href="#collectie">Bekijk collectie</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div style="border-radius:10px;overflow:hidden;"> 
+          <img alt="De Haai collectie" style="display:block;width:100%" src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='360'%3E%3Crect width='100%25' height='100%25' fill='%23ffecec'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-size='24' fill='%236b7280'%3EDe Haai - Lookbook%3C/text%3E%3C/svg%3E" />
+        </div>
+      </div>
+    </section>
+
+    <section id="collectie">
+      <h3 style="margin-top:22px">Populaire items</h3>
+      <div class="grid" role="list">
+        <article class="card" role="listitem">
+          <img class="img" src="https://source.unsplash.com/400x400/?tshirt,red" alt="Haai Wave T‑shirt" />
+          <div class="product-title">Haai Wave T‑shirt</div>
+          <div class="price">€24,95</div>
+        </article>
+
+        <article class="card" role="listitem">
+          <img class="img" src="https://source.unsplash.com/400x400/?hoodie,red" alt="Deep Blue Hoodie" />
+          <div class="product-title">Deep Blue Hoodie</div>
+          <div class="price">€49,95</div>
+        </article>
+
+        <article class="card" role="listitem">
+          <img class="img" src="https://source.unsplash.com/400x400/?joggers,red" alt="Coastal Joggers" />
+          <div class="product-title">Coastal Joggers</div>
+          <div class="price">€39,95</div>
+        </article>
+
+        <article class="card" role="listitem">
+          <img class="img" src="https://source.unsplash.com/400x400/?cap,red" alt="Mini Haai Cap" />
+          <div class="product-title">Mini Haai Cap</div>
+          <div class="price">€14,95</div>
+        </article>
+      </div>
+    </section>
+
+    <section id="over" style="margin-top:20px">
+      <h3>Over De Haai</h3>
+      <p style="color:var(--muted);max-width:760px">De Haai is een fictief kledingmerk dat zich richt op moderne basics en een sterke focus heeft op duurzaamheid. Deze site is geen echte webshop.</p>
+    </section>
+
+    <section id="contact" style="margin-top:20px">
+      <h3>Contact</h3>
+      <p style="color:var(--muted)">Voor vragen: <a href="mailto:info@dehaai.nl">info@dehaai.nl</a></p>
+    </section>
+
+    <footer>
+      De Haai 
+    </footer>
+  </div>
+</body>
+</html>
